@@ -17,7 +17,7 @@ Home  | Details | Cart
 ![](https://github.com/luanolimpio/shop_demo/blob/main/Screenshots/home.png) | ![](https://github.com/luanolimpio/shop_demo/blob/main/Screenshots/details.png) | ![](https://github.com/luanolimpio/shop_demo/blob/main/Screenshots/cart.png)
 
 ## ✨ Features
- - Sign In with Demo Account — Since registration is not supported, use the provided credentials to access all features.
+ - Sign In with Demo Account - Since registration is not supported, use the provided credentials to access all features.
  - Browse a modern home screen featuring top-rated products and category filters.
  - View detailed product information including descriptions, prices, ratings, and categories.
  - Add products to your cart with a single tap from the home or product detail page.
@@ -43,3 +43,4 @@ To run this app, you'll need to have Xcode and CocoaPods installed. Follow these
  - In the project folder, install dependencies using CocoaPods by running pod install.
  - Open the generated .xcworkspace file in Xcode.
  - Build and run the app on a simulator or physical device.
+
