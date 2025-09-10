@@ -1,0 +1,26 @@
+PODS:
+  - Realm (20.0.3):
+    - Realm/Headers (= 20.0.3)
+  - Realm/Headers (20.0.3)
+  - RealmSwift (20.0.3):
+    - Realm (= 20.0.3)
+  - Swinject (2.9.1)
+
+DEPENDENCIES:
+  - RealmSwift
+  - Swinject (~> 2.9.1)
+
+SPEC REPOS:
+  trunk:
+    - Realm
+    - RealmSwift
+    - Swinject
+
+SPEC CHECKSUMS:
+  Realm: 853e5089d6042dff807bda000277eadfe2da93d2
+  RealmSwift: f33c19577cefcbf681345d721fcbc7b42be4c949
+  Swinject: a827d508c6270da03ec74e558e728917a888fa9b
+
+PODFILE CHECKSUM: 82b417c744640872c8ef588ad1faea8e9759e12e
+
+COCOAPODS: 1.16.2

@@ -11,7 +11,10 @@ import SwiftUI
 struct ShopDemoApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            MainView(
+                viewModel: DIContainer.shared.container.resolve(MainViewModel.self)!,
+                router: DIContainer.shared.container.resolve(NavigationRouter.self)!
+            )
         }
     }
 }

@@ -6,7 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3B918123BFEF655F4384C522 /* Pods_ShopDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 14B09A98F2C13743D960DAAB /* Pods_ShopDemo.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		14B09A98F2C13743D960DAAB /* Pods_ShopDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ShopDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		28E019AA08A6B7BCED90A97F /* Pods-ShopDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShopDemo.release.xcconfig"; path = "Target Support Files/Pods-ShopDemo/Pods-ShopDemo.release.xcconfig"; sourceTree = "<group>"; };
+		8FCFB4559107ECC25FDC122A /* Pods-ShopDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ShopDemo.debug.xcconfig"; path = "Target Support Files/Pods-ShopDemo/Pods-ShopDemo.debug.xcconfig"; sourceTree = "<group>"; };
 		AD8B3ACB2E562F7E00377B3D /* ShopDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ShopDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -23,17 +30,29 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3B918123BFEF655F4384C522 /* Pods_ShopDemo.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5FA5FBBE97DD4241C6BE9ADF /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				8FCFB4559107ECC25FDC122A /* Pods-ShopDemo.debug.xcconfig */,
+				28E019AA08A6B7BCED90A97F /* Pods-ShopDemo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		AD8B3AC22E562F7E00377B3D = {
 			isa = PBXGroup;
 			children = (
 				AD8B3ACD2E562F7E00377B3D /* ShopDemo */,
 				AD8B3ACC2E562F7E00377B3D /* Products */,
+				5FA5FBBE97DD4241C6BE9ADF /* Pods */,
+				C44EC1D077314D1C14ABF39C /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -45,6 +64,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		C44EC1D077314D1C14ABF39C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				14B09A98F2C13743D960DAAB /* Pods_ShopDemo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -52,9 +79,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = AD8B3AD92E562F7E00377B3D /* Build configuration list for PBXNativeTarget "ShopDemo" */;
 			buildPhases = (
+				30C7F177FDCB7FFCC37277BC /* [CP] Check Pods Manifest.lock */,
 				AD8B3AC72E562F7E00377B3D /* Sources */,
 				AD8B3AC82E562F7E00377B3D /* Frameworks */,
 				AD8B3AC92E562F7E00377B3D /* Resources */,
+				649C6B5336A665D5D37BE82A /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -64,8 +93,6 @@
 				AD8B3ACD2E562F7E00377B3D /* ShopDemo */,
 			);
 			name = ShopDemo;
-			packageProductDependencies = (
-			);
 			productName = ShopDemo;
 			productReference = AD8B3ACB2E562F7E00377B3D /* ShopDemo.app */;
 			productType = "com.apple.product-type.application";
@@ -113,6 +140,48 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		30C7F177FDCB7FFCC37277BC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ShopDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		649C6B5336A665D5D37BE82A /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShopDemo/Pods-ShopDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ShopDemo/Pods-ShopDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ShopDemo/Pods-ShopDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		AD8B3AC72E562F7E00377B3D /* Sources */ = {
@@ -246,6 +315,7 @@
 		};
 		AD8B3ADA2E562F7E00377B3D /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8FCFB4559107ECC25FDC122A /* Pods-ShopDemo.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -253,6 +323,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ShopDemo/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -274,6 +345,7 @@
 		};
 		AD8B3ADB2E562F7E00377B3D /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 28E019AA08A6B7BCED90A97F /* Pods-ShopDemo.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -281,6 +353,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"ShopDemo/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

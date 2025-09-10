@@ -1,0 +1,210 @@
+{
+  "" : {
+    "const-values" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master.swiftconstvalues",
+    "dependencies" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master.d",
+    "diagnostics" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master.dia",
+    "emit-module-dependencies" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master-emit-module.dia",
+    "swift-dependencies" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemo-master.swiftdeps"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Core/AppConstants.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AppConstants.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AppConstants.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AppConstants.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Core/DI/DIContainer.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DIContainer.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DIContainer.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DIContainer.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Core/Extensions/StringExtension.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StringExtension.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StringExtension.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StringExtension.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Core/NetworkError.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkError.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkError.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkError.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/DTOs/CartDTO.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartDTO.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartDTO.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartDTO.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/DTOs/EmptyDTO.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/EmptyDTO.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/EmptyDTO.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/EmptyDTO.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/DTOs/ProductDTO.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductDTO.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductDTO.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductDTO.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/DTOs/SignInDTO.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInDTO.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInDTO.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInDTO.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/DTOs/SignUpDTO.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpDTO.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpDTO.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpDTO.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Datasources/AuthDatasource.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasource.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasource.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasource.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Datasources/AuthDatasourceProtocol.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasourceProtocol.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasourceProtocol.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthDatasourceProtocol.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Datasources/StoreDatasource.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasource.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasource.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasource.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Datasources/StoreDatasourceProtocol.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasourceProtocol.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasourceProtocol.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreDatasourceProtocol.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Mappers/CartMapper.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartMapper.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartMapper.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/CartMapper.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Mappers/ProductMapper.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductMapper.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductMapper.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ProductMapper.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/NetworkService.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkService.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkService.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkService.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/NetworkServiceProtocol.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkServiceProtocol.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkServiceProtocol.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/NetworkServiceProtocol.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Repositories/AuthRepository.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepository.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepository.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepository.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Repositories/BaseRepository.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/BaseRepository.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/BaseRepository.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/BaseRepository.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Data/Remote/Repositories/StoreRepository.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepository.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepository.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepository.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/Models/Cart.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Cart.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Cart.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Cart.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/Models/Product.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Product.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Product.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/Product.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/Repositories/AuthRepositoryProtocol.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepositoryProtocol.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepositoryProtocol.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AuthRepositoryProtocol.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/Repositories/StoreRepositoryProtocol.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepositoryProtocol.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepositoryProtocol.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/StoreRepositoryProtocol.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/AddNewCartUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AddNewCartUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AddNewCartUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/AddNewCartUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/DeleteCartUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DeleteCartUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DeleteCartUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/DeleteCartUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/GetCartByIdUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCartByIdUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCartByIdUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCartByIdUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/GetCategoriesUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCategoriesUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCategoriesUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetCategoriesUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/GetProductsByCategoryUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsByCategoryUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsByCategoryUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsByCategoryUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/GetProductsUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GetProductsUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/SignInUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/SignUpUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Domain/UseCases/UpdateCartUseCase.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/UpdateCartUseCase.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/UpdateCartUseCase.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/UpdateCartUseCase.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Presentation/ViewModels/SignInViewModel.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInViewModel.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInViewModel.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInViewModel.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Presentation/ViewModels/SignUpViewModel.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpViewModel.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpViewModel.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpViewModel.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Presentation/Views/MainView.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/MainView.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/MainView.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/MainView.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Presentation/Views/SignInView.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInView.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInView.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignInView.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/Presentation/Views/SignUpView.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpView.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpView.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/SignUpView.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/ShopDemo/ShopDemoApp.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemoApp.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemoApp.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/ShopDemoApp.o"
+  },
+  "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/luanolimpio/Development/projects/ios/ShopDemo/build/ShopDemo.build/Release-iphoneos/ShopDemo.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}
